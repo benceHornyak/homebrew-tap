@@ -6,13 +6,13 @@ class Zepplens < Formula
 
   on_macos do
     url "https://github.com/benceHornyak/zepplens/releases/download/v0.1.0/zepplens-darwin-arm64.tar.gz"
-    sha256 "ef1ab6fab0cd76f7729134d401b3985a5e12e92b20402e515ea03220c6cfa9f7"
+    sha256 "9da3f073c706ded1c646e559cddeed7280434224caf6b41d9702d42f1eef61b7"
     depends_on arch: :arm64
   end
 
   on_linux do
     url "https://github.com/benceHornyak/zepplens/releases/download/v0.1.0/zepplens-linux-x64.tar.gz"
-    sha256 "405314346948cac5b2062fc1c5946dc85efd7869c24e29f71324182078465f38"
+    sha256 "452f021d3443cd7713cf14cfbcfb766e54a84dbb9ac7e2cba3b54dfe94f93f52"
     depends_on arch: :x86_64
   end
 
